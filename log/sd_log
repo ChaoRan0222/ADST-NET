@@ -1,0 +1,62 @@
+------------ Options -------------
+config: ./config/SD.conf
+cuda: 0
+seed: 921
+batch_size: 64
+max_epoch: 100
+learning_rate: 0.001
+weight_decay: 0.001
+use_early_stop: True
+early_stop_patience: 20
+lr_milestones: 1,10,30,50
+lr_gamma: 0.6
+input_len: 12
+output_len: 12
+train_ratio: 0.6
+val_ratio: 0.2
+test_ratio: 0.2
+layers: 5
+tem_patchsize: 12
+tem_patchnum: 1
+factors: 32
+recur_times: 9
+spa_patchsize: 2
+spa_patchnum: 512
+node_num: 716
+tod: 96
+dow: 7
+input_dims: 64
+node_dims: 64
+tod_dims: 32
+dow_dims: 32
+traffic_file: ./data/SD/flowsd.npz
+meta_file: ./data/SD/sd_meta.csv
+adj_file: ./data/SD/adj.npy
+model_file: ./cpt/sd_model
+log_file: ./log/sd_log
+-------------- End ----------------
+
+------------ Loading Data -------------
+Data shape: (35040, 716, 1)
+Locations shape: (2, 716)
+Training set shape: (21001, 12, 716, 1)
+Validation set shape: (6985, 12, 716, 1)
+Test set shape: (6985, 12, 716, 1)
+Mean: 247.28200918338817 & Standard deviation: 184.31693666456243
+------------ End -------------
+
+Total number of parameters: 2,433,080
+======================TEST MODE======================
+step 1, mae: 11.9532, rmse: 19.2086, mape: 0.0803
+step 2, mae: 13.6254, rmse: 22.5211, mape: 0.0896
+step 3, mae: 14.7555, rmse: 24.5862, mape: 0.0965
+step 4, mae: 15.6136, rmse: 26.0810, mape: 0.1006
+step 5, mae: 16.4076, rmse: 27.4133, mape: 0.1061
+step 6, mae: 17.0572, rmse: 28.4789, mape: 0.1103
+step 7, mae: 17.6360, rmse: 29.4150, mape: 0.1139
+step 8, mae: 18.1201, rmse: 30.2529, mape: 0.1180
+step 9, mae: 18.6779, rmse: 31.2144, mape: 0.1215
+step 10, mae: 19.1404, rmse: 32.0524, mape: 0.1252
+step 11, mae: 19.5312, rmse: 32.8248, mape: 0.1296
+step 12, mae: 19.9045, rmse: 33.5985, mape: 0.1330
+average, mae: 16.8684, rmse: 28.4485, mape: 0.1104

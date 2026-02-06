@@ -1,0 +1,10 @@
+python main02.py --config ./config/SD.conf
+
+
+
+
+python main02.py --config ./config/d05.conf
+
+python main02.py --config ./config/d08.conf
+
+python main_multitask.py --config_file config/d05_multitask.conf --multi_task

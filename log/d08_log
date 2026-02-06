@@ -1,0 +1,1207 @@
+------------ Options -------------
+config: ./config/d08.conf
+cuda: 0
+seed: 326
+batch_size: 64
+max_epoch: 100
+learning_rate: 0.001
+weight_decay: 0.001
+use_early_stop: True
+early_stop_patience: 10
+lr_milestones: 1,10,30,50
+lr_gamma: 0.6
+input_len: 12
+output_len: 12
+train_ratio: 0.6
+val_ratio: 0.2
+test_ratio: 0.2
+layers: 5
+tem_patchsize: 12
+tem_patchnum: 1
+factors: 128
+recur_times: 9
+spa_patchsize: 3
+spa_patchnum: 512
+node_num: 1091
+tod: 96
+dow: 7
+input_dims: 64
+node_dims: 48
+tod_dims: 30
+dow_dims: 30
+traffic_file: ./data/d08/d08.npz
+meta_file: ./data/d08/d08.csv
+adj_file: ./data/d08/adj.npy
+model_file: cpt/d08_model
+log_file: log/d08_log
+-------------- End ----------------
+
+------------ Loading Data -------------
+Data shape: (51840, 1091, 1)
+Locations shape: (2, 1091)
+Training set shape: (31081, 12, 1091, 1)
+Validation set shape: (10345, 12, 1091, 1)
+Test set shape: (10345, 12, 1091, 1)
+Mean: 223.15673828125 & Standard deviation: 140.89111328125
+------------ End -------------
+
+Total number of parameters: 1,971,178
+======================TRAIN MODE======================
+epoch 1, lr 0.001000, loss 21.5011, time 3.05 min
+step 1, mae: 14.2235, rmse: 22.1220, mape: 0.0913
+step 2, mae: 15.1808, rmse: 23.8158, mape: 0.0955
+step 3, mae: 16.0363, rmse: 25.1073, mape: 0.1039
+step 4, mae: 16.8459, rmse: 26.3107, mape: 0.1092
+step 5, mae: 17.1988, rmse: 26.9816, mape: 0.1117
+step 6, mae: 17.9276, rmse: 27.8251, mape: 0.1228
+step 7, mae: 18.4734, rmse: 28.5377, mape: 0.1278
+step 8, mae: 19.0743, rmse: 29.3725, mape: 0.1318
+step 9, mae: 19.4567, rmse: 29.9911, mape: 0.1317
+step 10, mae: 19.8339, rmse: 30.6183, mape: 0.1310
+step 11, mae: 20.4543, rmse: 31.3529, mape: 0.1369
+step 12, mae: 21.1547, rmse: 32.2847, mape: 0.1403
+average, mae: 17.9886, rmse: 28.0194, mape: 0.1195
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 2, lr 0.000600, loss 17.3611, time 3.06 min
+step 1, mae: 13.8778, rmse: 21.7349, mape: 0.0875
+step 2, mae: 14.6874, rmse: 23.1941, mape: 0.0928
+step 3, mae: 15.3404, rmse: 24.2791, mape: 0.0969
+step 4, mae: 15.8235, rmse: 25.0823, mape: 0.1044
+step 5, mae: 16.8626, rmse: 26.0288, mape: 0.1255
+step 6, mae: 16.7397, rmse: 26.5222, mape: 0.1074
+step 7, mae: 17.3304, rmse: 27.1626, mape: 0.1175
+step 8, mae: 17.7369, rmse: 27.7826, mape: 0.1175
+step 9, mae: 18.3906, rmse: 28.4017, mape: 0.1306
+step 10, mae: 18.7161, rmse: 28.9355, mape: 0.1308
+step 11, mae: 19.2245, rmse: 29.5419, mape: 0.1364
+step 12, mae: 19.8568, rmse: 30.2850, mape: 0.1424
+average, mae: 17.0492, rmse: 26.6982, mape: 0.1158
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 3, lr 0.000600, loss 16.6476, time 3.06 min
+step 1, mae: 13.5808, rmse: 21.4725, mape: 0.0881
+step 2, mae: 14.3587, rmse: 22.8835, mape: 0.0934
+step 3, mae: 15.0324, rmse: 23.9325, mape: 0.0993
+step 4, mae: 15.5842, rmse: 24.7393, mape: 0.1053
+step 5, mae: 16.0950, rmse: 25.4396, mape: 0.1115
+step 6, mae: 16.4728, rmse: 26.0413, mape: 0.1122
+step 7, mae: 16.8641, rmse: 26.6013, mape: 0.1140
+step 8, mae: 17.2469, rmse: 27.1135, mape: 0.1171
+step 9, mae: 17.6111, rmse: 27.6032, mape: 0.1198
+step 10, mae: 17.9897, rmse: 28.0758, mape: 0.1233
+step 11, mae: 18.4302, rmse: 28.6023, mape: 0.1285
+step 12, mae: 18.8621, rmse: 29.1440, mape: 0.1320
+average, mae: 16.5110, rmse: 26.0695, mape: 0.1120
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 4, lr 0.000600, loss 16.2425, time 3.04 min
+step 1, mae: 13.5209, rmse: 21.3680, mape: 0.0887
+step 2, mae: 14.2487, rmse: 22.6904, mape: 0.0947
+step 3, mae: 14.7760, rmse: 23.6462, mape: 0.0962
+step 4, mae: 15.3269, rmse: 24.4463, mape: 0.1020
+step 5, mae: 15.8302, rmse: 25.1400, mape: 0.1077
+step 6, mae: 16.2846, rmse: 25.7180, mape: 0.1122
+step 7, mae: 16.7540, rmse: 26.2811, mape: 0.1177
+step 8, mae: 17.0957, rmse: 26.7803, mape: 0.1197
+step 9, mae: 17.5198, rmse: 27.2813, mape: 0.1248
+step 10, mae: 17.8783, rmse: 27.7638, mape: 0.1272
+step 11, mae: 18.2272, rmse: 28.2500, mape: 0.1298
+step 12, mae: 18.7063, rmse: 28.8271, mape: 0.1339
+average, mae: 16.3477, rmse: 25.7776, mape: 0.1129
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 5, lr 0.000600, loss 15.9431, time 3.05 min
+step 1, mae: 13.3367, rmse: 21.2364, mape: 0.0851
+step 2, mae: 14.0042, rmse: 22.5355, mape: 0.0894
+step 3, mae: 14.5708, rmse: 23.4622, mape: 0.0934
+step 4, mae: 15.0401, rmse: 24.1905, mape: 0.0972
+step 5, mae: 15.4034, rmse: 24.8173, mape: 0.0982
+step 6, mae: 15.7576, rmse: 25.3566, mape: 0.1010
+step 7, mae: 16.1156, rmse: 25.8722, mape: 0.1036
+step 8, mae: 16.4815, rmse: 26.3627, mape: 0.1070
+step 9, mae: 16.7854, rmse: 26.7925, mape: 0.1092
+step 10, mae: 17.1091, rmse: 27.2326, mape: 0.1110
+step 11, mae: 17.4333, rmse: 27.6592, mape: 0.1135
+step 12, mae: 17.8376, rmse: 28.1749, mape: 0.1158
+average, mae: 15.8232, rmse: 25.3906, mape: 0.1020
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 6, lr 0.000600, loss 15.7366, time 3.05 min
+step 1, mae: 13.3933, rmse: 21.2421, mape: 0.0851
+step 2, mae: 14.0479, rmse: 22.5103, mape: 0.0901
+step 3, mae: 14.5269, rmse: 23.3800, mape: 0.0937
+step 4, mae: 15.0349, rmse: 24.1697, mape: 0.0968
+step 5, mae: 15.4468, rmse: 24.7692, mape: 0.1019
+step 6, mae: 15.7651, rmse: 25.2326, mape: 0.1058
+step 7, mae: 16.0946, rmse: 25.6651, mape: 0.1099
+step 8, mae: 16.3854, rmse: 26.1045, mape: 0.1118
+step 9, mae: 16.7261, rmse: 26.5543, mape: 0.1150
+step 10, mae: 17.1202, rmse: 27.0476, mape: 0.1184
+step 11, mae: 17.5008, rmse: 27.5278, mape: 0.1216
+step 12, mae: 17.9291, rmse: 28.0431, mape: 0.1250
+average, mae: 15.8313, rmse: 25.2654, mape: 0.1063
+Early stopping counter: 1 out of 10
+epoch 7, lr 0.000600, loss 15.5613, time 3.05 min
+step 1, mae: 13.2361, rmse: 21.0838, mape: 0.0839
+step 2, mae: 13.8545, rmse: 22.3372, mape: 0.0882
+step 3, mae: 14.3878, rmse: 23.2615, mape: 0.0919
+step 4, mae: 14.8723, rmse: 23.9913, mape: 0.0967
+step 5, mae: 15.2341, rmse: 24.6189, mape: 0.0981
+step 6, mae: 15.6419, rmse: 25.1827, mape: 0.1015
+step 7, mae: 16.0986, rmse: 25.7202, mape: 0.1069
+step 8, mae: 16.4817, rmse: 26.2249, mape: 0.1101
+step 9, mae: 16.7628, rmse: 26.6667, mape: 0.1109
+step 10, mae: 17.2060, rmse: 27.1028, mape: 0.1177
+step 11, mae: 17.4715, rmse: 27.5190, mape: 0.1179
+step 12, mae: 17.9700, rmse: 28.0396, mape: 0.1239
+average, mae: 15.7684, rmse: 25.2306, mape: 0.1040
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 8, lr 0.000600, loss 15.3799, time 3.05 min
+step 1, mae: 13.2392, rmse: 21.0164, mape: 0.0876
+step 2, mae: 13.8192, rmse: 22.2432, mape: 0.0905
+step 3, mae: 14.3582, rmse: 23.1682, mape: 0.0944
+step 4, mae: 14.8453, rmse: 23.9073, mape: 0.0991
+step 5, mae: 15.2236, rmse: 24.5382, mape: 0.1005
+step 6, mae: 15.5671, rmse: 25.0487, mape: 0.1028
+step 7, mae: 15.9611, rmse: 25.5176, mape: 0.1083
+step 8, mae: 16.3814, rmse: 26.0228, mape: 0.1133
+step 9, mae: 16.6319, rmse: 26.4183, mape: 0.1144
+step 10, mae: 16.8378, rmse: 26.7918, mape: 0.1138
+step 11, mae: 17.1285, rmse: 27.2012, mape: 0.1156
+step 12, mae: 17.4000, rmse: 27.6085, mape: 0.1166
+average, mae: 15.6163, rmse: 25.0344, mape: 0.1047
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 9, lr 0.000600, loss 15.2393, time 3.05 min
+step 1, mae: 13.2557, rmse: 21.0132, mape: 0.0852
+step 2, mae: 13.8769, rmse: 22.2880, mape: 0.0891
+step 3, mae: 14.3572, rmse: 23.1584, mape: 0.0922
+step 4, mae: 14.7775, rmse: 23.8544, mape: 0.0951
+step 5, mae: 15.1105, rmse: 24.4380, mape: 0.0969
+step 6, mae: 15.4607, rmse: 24.9486, mape: 0.0999
+step 7, mae: 15.7357, rmse: 25.3975, mape: 0.1014
+step 8, mae: 16.0476, rmse: 25.8513, mape: 0.1033
+step 9, mae: 16.2569, rmse: 26.1804, mape: 0.1045
+step 10, mae: 16.5461, rmse: 26.5465, mape: 0.1071
+step 11, mae: 16.8447, rmse: 26.9411, mape: 0.1093
+step 12, mae: 17.2073, rmse: 27.3830, mape: 0.1122
+average, mae: 15.4567, rmse: 24.9040, mape: 0.0997
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 10, lr 0.000600, loss 15.1326, time 3.05 min
+step 1, mae: 13.1512, rmse: 20.9364, mape: 0.0837
+step 2, mae: 13.7561, rmse: 22.2061, mape: 0.0874
+step 3, mae: 14.2370, rmse: 23.0861, mape: 0.0906
+step 4, mae: 14.6127, rmse: 23.7495, mape: 0.0932
+step 5, mae: 14.9826, rmse: 24.3387, mape: 0.0958
+step 6, mae: 15.2748, rmse: 24.8073, mape: 0.0977
+step 7, mae: 15.6026, rmse: 25.2793, mape: 0.1002
+step 8, mae: 15.8400, rmse: 25.6468, mape: 0.1020
+step 9, mae: 16.0814, rmse: 26.0185, mape: 0.1035
+step 10, mae: 16.3427, rmse: 26.3687, mape: 0.1056
+step 11, mae: 16.6227, rmse: 26.7490, mape: 0.1079
+step 12, mae: 16.9862, rmse: 27.2019, mape: 0.1108
+average, mae: 15.2911, rmse: 24.7671, mape: 0.0982
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 11, lr 0.000360, loss 14.9241, time 3.05 min
+step 1, mae: 13.0542, rmse: 20.7818, mape: 0.0857
+step 2, mae: 13.6237, rmse: 22.0302, mape: 0.0882
+step 3, mae: 14.0684, rmse: 22.9011, mape: 0.0899
+step 4, mae: 14.4424, rmse: 23.5448, mape: 0.0927
+step 5, mae: 14.7807, rmse: 24.1028, mape: 0.0949
+step 6, mae: 15.1371, rmse: 24.6383, mape: 0.0968
+step 7, mae: 15.4890, rmse: 25.0851, mape: 0.1006
+step 8, mae: 15.7283, rmse: 25.4570, mape: 0.1023
+step 9, mae: 15.9763, rmse: 25.8561, mape: 0.1033
+step 10, mae: 16.1911, rmse: 26.1622, mape: 0.1051
+step 11, mae: 16.4543, rmse: 26.5481, mape: 0.1067
+step 12, mae: 16.7694, rmse: 26.9458, mape: 0.1092
+average, mae: 15.1432, rmse: 24.5719, mape: 0.0980
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 12, lr 0.000360, loss 14.8295, time 3.05 min
+step 1, mae: 12.9626, rmse: 20.7001, mape: 0.0829
+step 2, mae: 13.5411, rmse: 21.9454, mape: 0.0870
+step 3, mae: 14.0431, rmse: 22.8563, mape: 0.0897
+step 4, mae: 14.4381, rmse: 23.5410, mape: 0.0920
+step 5, mae: 14.8288, rmse: 24.1019, mape: 0.0964
+step 6, mae: 15.1209, rmse: 24.5796, mape: 0.0978
+step 7, mae: 15.4570, rmse: 25.0189, mape: 0.1017
+step 8, mae: 15.7182, rmse: 25.4317, mape: 0.1029
+step 9, mae: 16.0076, rmse: 25.7920, mape: 0.1066
+step 10, mae: 16.2643, rmse: 26.1200, mape: 0.1093
+step 11, mae: 16.5117, rmse: 26.4696, mape: 0.1111
+step 12, mae: 16.8396, rmse: 26.8734, mape: 0.1143
+average, mae: 15.1447, rmse: 24.5202, mape: 0.0993
+Early stopping counter: 1 out of 10
+epoch 13, lr 0.000360, loss 14.7532, time 3.06 min
+step 1, mae: 12.9618, rmse: 20.6499, mape: 0.0826
+step 2, mae: 13.5605, rmse: 21.9475, mape: 0.0853
+step 3, mae: 14.0427, rmse: 22.8497, mape: 0.0884
+step 4, mae: 14.4243, rmse: 23.5255, mape: 0.0907
+step 5, mae: 14.7400, rmse: 24.0698, mape: 0.0928
+step 6, mae: 15.0543, rmse: 24.5653, mape: 0.0947
+step 7, mae: 15.3652, rmse: 25.0290, mape: 0.0969
+step 8, mae: 15.6774, rmse: 25.4637, mape: 0.0990
+step 9, mae: 15.8979, rmse: 25.8316, mape: 0.1007
+step 10, mae: 16.1235, rmse: 26.1432, mape: 0.1031
+step 11, mae: 16.4102, rmse: 26.5062, mape: 0.1047
+step 12, mae: 16.6901, rmse: 26.8773, mape: 0.1065
+average, mae: 15.0793, rmse: 24.5241, mape: 0.0954
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 14, lr 0.000360, loss 14.6786, time 3.06 min
+step 1, mae: 12.8130, rmse: 20.5130, mape: 0.0824
+step 2, mae: 13.4388, rmse: 21.8235, mape: 0.0865
+step 3, mae: 13.9312, rmse: 22.7261, mape: 0.0895
+step 4, mae: 14.3226, rmse: 23.4003, mape: 0.0922
+step 5, mae: 14.6723, rmse: 23.9707, mape: 0.0947
+step 6, mae: 14.9757, rmse: 24.4584, mape: 0.0965
+step 7, mae: 15.2619, rmse: 24.9121, mape: 0.0978
+step 8, mae: 15.5572, rmse: 25.3286, mape: 0.1007
+step 9, mae: 15.8143, rmse: 25.6968, mape: 0.1033
+step 10, mae: 16.0531, rmse: 26.0464, mape: 0.1048
+step 11, mae: 16.2960, rmse: 26.3720, mape: 0.1072
+step 12, mae: 16.5668, rmse: 26.7372, mape: 0.1092
+average, mae: 14.9755, rmse: 24.4016, mape: 0.0971
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 15, lr 0.000360, loss 14.6204, time 3.08 min
+step 1, mae: 12.7729, rmse: 20.4309, mape: 0.0820
+step 2, mae: 13.4293, rmse: 21.8089, mape: 0.0853
+step 3, mae: 13.9342, rmse: 22.7376, mape: 0.0882
+step 4, mae: 14.3421, rmse: 23.4210, mape: 0.0907
+step 5, mae: 14.6635, rmse: 23.9693, mape: 0.0926
+step 6, mae: 14.9657, rmse: 24.4436, mape: 0.0949
+step 7, mae: 15.2192, rmse: 24.8539, mape: 0.0965
+step 8, mae: 15.5593, rmse: 25.2998, mape: 0.0993
+step 9, mae: 15.7642, rmse: 25.6362, mape: 0.1002
+step 10, mae: 16.0204, rmse: 25.9846, mape: 0.1025
+step 11, mae: 16.2274, rmse: 26.2963, mape: 0.1039
+step 12, mae: 16.4883, rmse: 26.6473, mape: 0.1059
+average, mae: 14.9491, rmse: 24.3628, mape: 0.0952
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 16, lr 0.000360, loss 14.5560, time 3.06 min
+step 1, mae: 12.6857, rmse: 20.3376, mape: 0.0808
+step 2, mae: 13.4519, rmse: 21.7773, mape: 0.0858
+step 3, mae: 13.9389, rmse: 22.6895, mape: 0.0890
+step 4, mae: 14.2649, rmse: 23.3391, mape: 0.0908
+step 5, mae: 14.5980, rmse: 23.8917, mape: 0.0929
+step 6, mae: 14.8919, rmse: 24.3510, mape: 0.0947
+step 7, mae: 15.1561, rmse: 24.7679, mape: 0.0969
+step 8, mae: 15.4042, rmse: 25.1283, mape: 0.0994
+step 9, mae: 15.6808, rmse: 25.5196, mape: 0.1008
+step 10, mae: 15.9633, rmse: 25.8944, mape: 0.1029
+step 11, mae: 16.1239, rmse: 26.1596, mape: 0.1045
+step 12, mae: 16.4405, rmse: 26.5466, mape: 0.1066
+average, mae: 14.8836, rmse: 24.2676, mape: 0.0954
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 17, lr 0.000360, loss 14.4967, time 3.07 min
+step 1, mae: 12.5879, rmse: 20.2283, mape: 0.0805
+step 2, mae: 13.3491, rmse: 21.7232, mape: 0.0848
+step 3, mae: 13.8605, rmse: 22.6653, mape: 0.0882
+step 4, mae: 14.2526, rmse: 23.3584, mape: 0.0899
+step 5, mae: 14.6181, rmse: 23.9595, mape: 0.0921
+step 6, mae: 14.9372, rmse: 24.4635, mape: 0.0941
+step 7, mae: 15.2289, rmse: 24.9174, mape: 0.0963
+step 8, mae: 15.5108, rmse: 25.3706, mape: 0.0983
+step 9, mae: 15.7746, rmse: 25.7503, mape: 0.1000
+step 10, mae: 15.9694, rmse: 26.0406, mape: 0.1019
+step 11, mae: 16.2143, rmse: 26.3803, mape: 0.1038
+step 12, mae: 16.5227, rmse: 26.7519, mape: 0.1059
+average, mae: 14.9024, rmse: 24.3761, mape: 0.0946
+Early stopping counter: 1 out of 10
+epoch 18, lr 0.000360, loss 14.4389, time 3.07 min
+step 1, mae: 12.6022, rmse: 20.1924, mape: 0.0809
+step 2, mae: 13.3282, rmse: 21.6636, mape: 0.0853
+step 3, mae: 13.8248, rmse: 22.5931, mape: 0.0883
+step 4, mae: 14.2011, rmse: 23.2530, mape: 0.0907
+step 5, mae: 14.5390, rmse: 23.8272, mape: 0.0929
+step 6, mae: 14.8357, rmse: 24.2970, mape: 0.0949
+step 7, mae: 15.1389, rmse: 24.7287, mape: 0.0980
+step 8, mae: 15.4168, rmse: 25.1310, mape: 0.1007
+step 9, mae: 15.6484, rmse: 25.4964, mape: 0.1023
+step 10, mae: 15.8703, rmse: 25.8352, mape: 0.1036
+step 11, mae: 16.1305, rmse: 26.1909, mape: 0.1058
+step 12, mae: 16.3877, rmse: 26.5415, mape: 0.1075
+average, mae: 14.8272, rmse: 24.2168, mape: 0.0959
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 19, lr 0.000360, loss 14.3953, time 3.06 min
+step 1, mae: 12.5263, rmse: 20.1198, mape: 0.0822
+step 2, mae: 13.3151, rmse: 21.6335, mape: 0.0868
+step 3, mae: 13.8523, rmse: 22.5501, mape: 0.0914
+step 4, mae: 14.2096, rmse: 23.2149, mape: 0.0926
+step 5, mae: 14.5120, rmse: 23.7679, mape: 0.0941
+step 6, mae: 14.8049, rmse: 24.2494, mape: 0.0968
+step 7, mae: 15.0666, rmse: 24.6868, mape: 0.0978
+step 8, mae: 15.3527, rmse: 25.0787, mape: 0.1014
+step 9, mae: 15.5713, rmse: 25.4414, mape: 0.1023
+step 10, mae: 15.8242, rmse: 25.7718, mape: 0.1051
+step 11, mae: 16.0580, rmse: 26.1222, mape: 0.1067
+step 12, mae: 16.3457, rmse: 26.5265, mape: 0.1082
+average, mae: 14.7868, rmse: 24.1681, mape: 0.0971
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 20, lr 0.000360, loss 14.3345, time 3.06 min
+step 1, mae: 12.4824, rmse: 20.0620, mape: 0.0814
+step 2, mae: 13.2637, rmse: 21.6145, mape: 0.0847
+step 3, mae: 13.7660, rmse: 22.5491, mape: 0.0874
+step 4, mae: 14.1451, rmse: 23.2221, mape: 0.0894
+step 5, mae: 14.4695, rmse: 23.7803, mape: 0.0918
+step 6, mae: 14.7933, rmse: 24.2831, mape: 0.0940
+step 7, mae: 15.0555, rmse: 24.7026, mape: 0.0957
+step 8, mae: 15.2997, rmse: 25.0856, mape: 0.0976
+step 9, mae: 15.5466, rmse: 25.4677, mape: 0.0994
+step 10, mae: 15.7863, rmse: 25.8113, mape: 0.1015
+step 11, mae: 16.0616, rmse: 26.1909, mape: 0.1033
+step 12, mae: 16.3532, rmse: 26.5550, mape: 0.1060
+average, mae: 14.7522, rmse: 24.1836, mape: 0.0944
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 21, lr 0.000360, loss 14.3066, time 3.07 min
+step 1, mae: 12.4908, rmse: 20.0323, mape: 0.0821
+step 2, mae: 13.3138, rmse: 21.6163, mape: 0.0867
+step 3, mae: 13.8207, rmse: 22.5358, mape: 0.0906
+step 4, mae: 14.1600, rmse: 23.1782, mape: 0.0924
+step 5, mae: 14.4561, rmse: 23.7112, mape: 0.0943
+step 6, mae: 14.7293, rmse: 24.1805, mape: 0.0956
+step 7, mae: 15.0240, rmse: 24.5949, mape: 0.0989
+step 8, mae: 15.2668, rmse: 24.9897, mape: 0.1002
+step 9, mae: 15.5036, rmse: 25.3443, mape: 0.1021
+step 10, mae: 15.6914, rmse: 25.6655, mape: 0.1020
+step 11, mae: 15.9236, rmse: 25.9555, mape: 0.1052
+step 12, mae: 16.1660, rmse: 26.2992, mape: 0.1064
+average, mae: 14.7124, rmse: 24.0771, mape: 0.0964
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 22, lr 0.000360, loss 14.2571, time 3.07 min
+step 1, mae: 12.4154, rmse: 19.9582, mape: 0.0814
+step 2, mae: 13.2682, rmse: 21.5488, mape: 0.0859
+step 3, mae: 13.7568, rmse: 22.4753, mape: 0.0882
+step 4, mae: 14.0961, rmse: 23.1084, mape: 0.0909
+step 5, mae: 14.3899, rmse: 23.6588, mape: 0.0920
+step 6, mae: 14.6868, rmse: 24.1410, mape: 0.0938
+step 7, mae: 15.0041, rmse: 24.5915, mape: 0.0965
+step 8, mae: 15.2408, rmse: 24.9727, mape: 0.0984
+step 9, mae: 15.4623, rmse: 25.3403, mape: 0.0995
+step 10, mae: 15.6940, rmse: 25.6467, mape: 0.1021
+step 11, mae: 15.9073, rmse: 25.9752, mape: 0.1036
+step 12, mae: 16.1845, rmse: 26.3398, mape: 0.1057
+average, mae: 14.6758, rmse: 24.0507, mape: 0.0948
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 23, lr 0.000360, loss 14.2234, time 3.05 min
+step 1, mae: 12.3338, rmse: 19.9032, mape: 0.0789
+step 2, mae: 13.1888, rmse: 21.5204, mape: 0.0837
+step 3, mae: 13.6774, rmse: 22.4405, mape: 0.0867
+step 4, mae: 14.0403, rmse: 23.0930, mape: 0.0889
+step 5, mae: 14.3634, rmse: 23.6385, mape: 0.0912
+step 6, mae: 14.6520, rmse: 24.1173, mape: 0.0932
+step 7, mae: 14.9415, rmse: 24.5662, mape: 0.0950
+step 8, mae: 15.1793, rmse: 24.9484, mape: 0.0967
+step 9, mae: 15.4050, rmse: 25.3059, mape: 0.0982
+step 10, mae: 15.6117, rmse: 25.6081, mape: 0.0998
+step 11, mae: 15.8231, rmse: 25.9141, mape: 0.1014
+step 12, mae: 16.0857, rmse: 26.2556, mape: 0.1033
+average, mae: 14.6088, rmse: 24.0133, mape: 0.0931
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 24, lr 0.000360, loss 14.1771, time 3.05 min
+step 1, mae: 12.3110, rmse: 19.8797, mape: 0.0782
+step 2, mae: 13.1948, rmse: 21.5222, mape: 0.0830
+step 3, mae: 13.6844, rmse: 22.4408, mape: 0.0861
+step 4, mae: 14.0490, rmse: 23.0863, mape: 0.0885
+step 5, mae: 14.3615, rmse: 23.6284, mape: 0.0910
+step 6, mae: 14.6391, rmse: 24.0925, mape: 0.0927
+step 7, mae: 14.9123, rmse: 24.5135, mape: 0.0946
+step 8, mae: 15.1397, rmse: 24.9058, mape: 0.0961
+step 9, mae: 15.3739, rmse: 25.2500, mape: 0.0980
+step 10, mae: 15.5972, rmse: 25.5697, mape: 0.0997
+step 11, mae: 15.8240, rmse: 25.8940, mape: 0.1012
+step 12, mae: 16.0809, rmse: 26.2235, mape: 0.1035
+average, mae: 14.5976, rmse: 23.9871, mape: 0.0927
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 25, lr 0.000360, loss 14.1496, time 3.06 min
+step 1, mae: 12.3522, rmse: 19.8927, mape: 0.0794
+step 2, mae: 13.2397, rmse: 21.5486, mape: 0.0846
+step 3, mae: 13.7400, rmse: 22.4336, mape: 0.0895
+step 4, mae: 14.0821, rmse: 23.0646, mape: 0.0915
+step 5, mae: 14.3502, rmse: 23.5916, mape: 0.0921
+step 6, mae: 14.6364, rmse: 24.0435, mape: 0.0947
+step 7, mae: 14.8776, rmse: 24.4545, mape: 0.0957
+step 8, mae: 15.1264, rmse: 24.8235, mape: 0.0980
+step 9, mae: 15.3345, rmse: 25.1597, mape: 0.0993
+step 10, mae: 15.5371, rmse: 25.4514, mape: 0.1006
+step 11, mae: 15.7557, rmse: 25.7517, mape: 0.1027
+step 12, mae: 16.0123, rmse: 26.0911, mape: 0.1043
+average, mae: 14.5872, rmse: 23.9252, mape: 0.0944
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 26, lr 0.000360, loss 14.1120, time 3.06 min
+step 1, mae: 12.3511, rmse: 19.8739, mape: 0.0806
+step 2, mae: 13.2600, rmse: 21.5733, mape: 0.0846
+step 3, mae: 13.7483, rmse: 22.4995, mape: 0.0879
+step 4, mae: 14.1258, rmse: 23.1792, mape: 0.0896
+step 5, mae: 14.4107, rmse: 23.7018, mape: 0.0917
+step 6, mae: 14.6511, rmse: 24.1419, mape: 0.0930
+step 7, mae: 14.9134, rmse: 24.5594, mape: 0.0949
+step 8, mae: 15.1583, rmse: 24.9475, mape: 0.0963
+step 9, mae: 15.3884, rmse: 25.2920, mape: 0.0982
+step 10, mae: 15.5939, rmse: 25.5964, mape: 0.0998
+step 11, mae: 15.8335, rmse: 25.9365, mape: 0.1016
+step 12, mae: 16.0927, rmse: 26.2736, mape: 0.1036
+average, mae: 14.6275, rmse: 24.0347, mape: 0.0935
+Early stopping counter: 1 out of 10
+epoch 27, lr 0.000360, loss 14.0775, time 3.06 min
+step 1, mae: 12.2290, rmse: 19.7707, mape: 0.0786
+step 2, mae: 13.1483, rmse: 21.4605, mape: 0.0839
+step 3, mae: 13.6255, rmse: 22.3837, mape: 0.0863
+step 4, mae: 13.9956, rmse: 23.0363, mape: 0.0892
+step 5, mae: 14.2984, rmse: 23.5832, mape: 0.0908
+step 6, mae: 14.5819, rmse: 24.0498, mape: 0.0929
+step 7, mae: 14.8445, rmse: 24.4679, mape: 0.0942
+step 8, mae: 15.0867, rmse: 24.8390, mape: 0.0961
+step 9, mae: 15.3062, rmse: 25.1758, mape: 0.0978
+step 10, mae: 15.5151, rmse: 25.4940, mape: 0.0993
+step 11, mae: 15.7348, rmse: 25.8114, mape: 0.1010
+step 12, mae: 16.0006, rmse: 26.1640, mape: 0.1029
+average, mae: 14.5308, rmse: 23.9235, mape: 0.0928
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 28, lr 0.000360, loss 14.0165, time 3.08 min
+step 1, mae: 12.2056, rmse: 19.7401, mape: 0.0777
+step 2, mae: 13.1406, rmse: 21.4619, mape: 0.0832
+step 3, mae: 13.6293, rmse: 22.3850, mape: 0.0863
+step 4, mae: 14.0110, rmse: 23.0737, mape: 0.0886
+step 5, mae: 14.3063, rmse: 23.6111, mape: 0.0906
+step 6, mae: 14.5768, rmse: 24.0698, mape: 0.0924
+step 7, mae: 14.8316, rmse: 24.4784, mape: 0.0941
+step 8, mae: 15.0689, rmse: 24.8550, mape: 0.0958
+step 9, mae: 15.3064, rmse: 25.2250, mape: 0.0973
+step 10, mae: 15.5154, rmse: 25.5260, mape: 0.0989
+step 11, mae: 15.7386, rmse: 25.8436, mape: 0.1007
+step 12, mae: 15.9664, rmse: 26.1467, mape: 0.1026
+average, mae: 14.5249, rmse: 23.9394, mape: 0.0924
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 29, lr 0.000360, loss 14.0049, time 3.07 min
+step 1, mae: 12.2902, rmse: 19.7818, mape: 0.0793
+step 2, mae: 13.2455, rmse: 21.5291, mape: 0.0845
+step 3, mae: 13.7432, rmse: 22.4653, mape: 0.0879
+step 4, mae: 14.0671, rmse: 23.1213, mape: 0.0897
+step 5, mae: 14.3800, rmse: 23.6812, mape: 0.0920
+step 6, mae: 14.6476, rmse: 24.1466, mape: 0.0935
+step 7, mae: 14.9169, rmse: 24.5632, mape: 0.0952
+step 8, mae: 15.1756, rmse: 24.9677, mape: 0.0962
+step 9, mae: 15.4440, rmse: 25.3417, mape: 0.0984
+step 10, mae: 15.6265, rmse: 25.6313, mape: 0.0997
+step 11, mae: 15.8426, rmse: 25.9189, mape: 0.1022
+step 12, mae: 16.0979, rmse: 26.2327, mape: 0.1048
+average, mae: 14.6233, rmse: 24.0207, mape: 0.0936
+Early stopping counter: 1 out of 10
+epoch 30, lr 0.000360, loss 13.9606, time 3.05 min
+step 1, mae: 12.2016, rmse: 19.7383, mape: 0.0772
+step 2, mae: 13.1348, rmse: 21.4644, mape: 0.0828
+step 3, mae: 13.6211, rmse: 22.3981, mape: 0.0862
+step 4, mae: 13.9703, rmse: 23.0641, mape: 0.0881
+step 5, mae: 14.2696, rmse: 23.6139, mape: 0.0900
+step 6, mae: 14.5620, rmse: 24.0929, mape: 0.0923
+step 7, mae: 14.8197, rmse: 24.5186, mape: 0.0941
+step 8, mae: 15.0618, rmse: 24.9032, mape: 0.0958
+step 9, mae: 15.2855, rmse: 25.2423, mape: 0.0978
+step 10, mae: 15.4751, rmse: 25.5362, mape: 0.0990
+step 11, mae: 15.6765, rmse: 25.8291, mape: 0.1007
+step 12, mae: 15.9265, rmse: 26.1705, mape: 0.1026
+average, mae: 14.5007, rmse: 23.9527, mape: 0.0922
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 31, lr 0.000216, loss 13.8790, time 3.05 min
+step 1, mae: 12.1357, rmse: 19.6698, mape: 0.0772
+step 2, mae: 13.0840, rmse: 21.4188, mape: 0.0827
+step 3, mae: 13.5511, rmse: 22.3227, mape: 0.0855
+step 4, mae: 13.9123, rmse: 22.9812, mape: 0.0876
+step 5, mae: 14.2058, rmse: 23.5171, mape: 0.0895
+step 6, mae: 14.4792, rmse: 23.9732, mape: 0.0912
+step 7, mae: 14.7254, rmse: 24.3700, mape: 0.0931
+step 8, mae: 14.9642, rmse: 24.7569, mape: 0.0948
+step 9, mae: 15.1791, rmse: 25.0871, mape: 0.0966
+step 10, mae: 15.3823, rmse: 25.3861, mape: 0.0981
+step 11, mae: 15.5856, rmse: 25.6756, mape: 0.1000
+step 12, mae: 15.8716, rmse: 26.0554, mape: 0.1016
+average, mae: 14.4233, rmse: 23.8375, mape: 0.0915
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 32, lr 0.000216, loss 13.8427, time 3.07 min
+step 1, mae: 12.1525, rmse: 19.6544, mape: 0.0780
+step 2, mae: 13.0938, rmse: 21.3996, mape: 0.0837
+step 3, mae: 13.5526, rmse: 22.3032, mape: 0.0864
+step 4, mae: 13.9202, rmse: 22.9458, mape: 0.0895
+step 5, mae: 14.2039, rmse: 23.4843, mape: 0.0907
+step 6, mae: 14.4734, rmse: 23.9417, mape: 0.0925
+step 7, mae: 14.7294, rmse: 24.3404, mape: 0.0947
+step 8, mae: 14.9719, rmse: 24.7181, mape: 0.0969
+step 9, mae: 15.1776, rmse: 25.0622, mape: 0.0980
+step 10, mae: 15.3878, rmse: 25.3595, mape: 0.1002
+step 11, mae: 15.6089, rmse: 25.6625, mape: 0.1023
+step 12, mae: 15.8575, rmse: 25.9851, mape: 0.1044
+average, mae: 14.4277, rmse: 23.8073, mape: 0.0931
+Early stopping counter: 1 out of 10
+epoch 33, lr 0.000216, loss 13.8149, time 3.08 min
+step 1, mae: 12.1188, rmse: 19.6585, mape: 0.0772
+step 2, mae: 13.0799, rmse: 21.4236, mape: 0.0830
+step 3, mae: 13.5583, rmse: 22.3390, mape: 0.0861
+step 4, mae: 13.8993, rmse: 22.9854, mape: 0.0881
+step 5, mae: 14.2038, rmse: 23.5324, mape: 0.0901
+step 6, mae: 14.4685, rmse: 23.9900, mape: 0.0918
+step 7, mae: 14.7306, rmse: 24.4034, mape: 0.0937
+step 8, mae: 14.9633, rmse: 24.7772, mape: 0.0955
+step 9, mae: 15.1680, rmse: 25.0913, mape: 0.0974
+step 10, mae: 15.3565, rmse: 25.3801, mape: 0.0989
+step 11, mae: 15.5400, rmse: 25.6575, mape: 0.1001
+step 12, mae: 15.7935, rmse: 25.9999, mape: 0.1020
+average, mae: 14.4070, rmse: 23.8391, mape: 0.0920
+Early stopping counter: 2 out of 10
+epoch 34, lr 0.000216, loss 13.8029, time 3.07 min
+step 1, mae: 12.1162, rmse: 19.6317, mape: 0.0776
+step 2, mae: 13.0678, rmse: 21.3923, mape: 0.0830
+step 3, mae: 13.5391, rmse: 22.3116, mape: 0.0858
+step 4, mae: 13.8967, rmse: 22.9727, mape: 0.0881
+step 5, mae: 14.1989, rmse: 23.5236, mape: 0.0901
+step 6, mae: 14.4732, rmse: 23.9927, mape: 0.0921
+step 7, mae: 14.7421, rmse: 24.4023, mape: 0.0943
+step 8, mae: 14.9652, rmse: 24.7693, mape: 0.0950
+step 9, mae: 15.1761, rmse: 25.1131, mape: 0.0967
+step 10, mae: 15.3767, rmse: 25.4029, mape: 0.0987
+step 11, mae: 15.5949, rmse: 25.7216, mape: 0.1003
+step 12, mae: 15.8425, rmse: 26.0414, mape: 0.1026
+average, mae: 14.4160, rmse: 23.8440, mape: 0.0920
+Early stopping counter: 3 out of 10
+epoch 35, lr 0.000216, loss 13.7697, time 3.07 min
+step 1, mae: 12.0923, rmse: 19.6115, mape: 0.0767
+step 2, mae: 13.0560, rmse: 21.3818, mape: 0.0822
+step 3, mae: 13.5370, rmse: 22.2998, mape: 0.0853
+step 4, mae: 13.8760, rmse: 22.9489, mape: 0.0876
+step 5, mae: 14.1810, rmse: 23.5056, mape: 0.0894
+step 6, mae: 14.4422, rmse: 23.9480, mape: 0.0915
+step 7, mae: 14.6953, rmse: 24.3598, mape: 0.0929
+step 8, mae: 14.9447, rmse: 24.7419, mape: 0.0945
+step 9, mae: 15.1701, rmse: 25.0827, mape: 0.0962
+step 10, mae: 15.3517, rmse: 25.3926, mape: 0.0979
+step 11, mae: 15.5549, rmse: 25.7059, mape: 0.0995
+step 12, mae: 15.7945, rmse: 26.0380, mape: 0.1014
+average, mae: 14.3915, rmse: 23.8225, mape: 0.0913
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 36, lr 0.000216, loss 13.7437, time 3.08 min
+step 1, mae: 12.0761, rmse: 19.5972, mape: 0.0768
+step 2, mae: 13.0390, rmse: 21.3750, mape: 0.0824
+step 3, mae: 13.5141, rmse: 22.2889, mape: 0.0855
+step 4, mae: 13.8641, rmse: 22.9464, mape: 0.0875
+step 5, mae: 14.1627, rmse: 23.4929, mape: 0.0896
+step 6, mae: 14.4300, rmse: 23.9527, mape: 0.0913
+step 7, mae: 14.6935, rmse: 24.3623, mape: 0.0936
+step 8, mae: 14.9259, rmse: 24.7385, mape: 0.0953
+step 9, mae: 15.1392, rmse: 25.0842, mape: 0.0968
+step 10, mae: 15.3297, rmse: 25.3770, mape: 0.0981
+step 11, mae: 15.5321, rmse: 25.6779, mape: 0.1000
+step 12, mae: 15.7744, rmse: 26.0093, mape: 0.1018
+average, mae: 14.3737, rmse: 23.8128, mape: 0.0916
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 37, lr 0.000216, loss 13.7256, time 3.07 min
+step 1, mae: 12.0801, rmse: 19.5968, mape: 0.0768
+step 2, mae: 13.0420, rmse: 21.3695, mape: 0.0826
+step 3, mae: 13.5217, rmse: 22.2914, mape: 0.0854
+step 4, mae: 13.8822, rmse: 22.9459, mape: 0.0877
+step 5, mae: 14.1990, rmse: 23.5194, mape: 0.0894
+step 6, mae: 14.4702, rmse: 23.9685, mape: 0.0913
+step 7, mae: 14.7360, rmse: 24.3828, mape: 0.0930
+step 8, mae: 14.9615, rmse: 24.7576, mape: 0.0946
+step 9, mae: 15.1825, rmse: 25.1004, mape: 0.0961
+step 10, mae: 15.3946, rmse: 25.4101, mape: 0.0976
+step 11, mae: 15.5996, rmse: 25.7095, mape: 0.0993
+step 12, mae: 15.8216, rmse: 26.0013, mape: 0.1010
+average, mae: 14.4078, rmse: 23.8259, mape: 0.0912
+Early stopping counter: 1 out of 10
+epoch 38, lr 0.000216, loss 13.7125, time 3.07 min
+step 1, mae: 12.0616, rmse: 19.5827, mape: 0.0766
+step 2, mae: 13.0403, rmse: 21.3662, mape: 0.0827
+step 3, mae: 13.5088, rmse: 22.2954, mape: 0.0850
+step 4, mae: 13.8579, rmse: 22.9398, mape: 0.0878
+step 5, mae: 14.1477, rmse: 23.4791, mape: 0.0895
+step 6, mae: 14.4121, rmse: 23.9343, mape: 0.0911
+step 7, mae: 14.6703, rmse: 24.3199, mape: 0.0937
+step 8, mae: 14.9044, rmse: 24.7002, mape: 0.0951
+step 9, mae: 15.1078, rmse: 25.0286, mape: 0.0967
+step 10, mae: 15.3008, rmse: 25.3181, mape: 0.0985
+step 11, mae: 15.4889, rmse: 25.6148, mape: 0.0997
+step 12, mae: 15.7241, rmse: 25.9288, mape: 0.1015
+average, mae: 14.3523, rmse: 23.7784, mape: 0.0915
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 39, lr 0.000216, loss 13.6896, time 3.07 min
+step 1, mae: 12.0804, rmse: 19.6026, mape: 0.0765
+step 2, mae: 13.0404, rmse: 21.3845, mape: 0.0825
+step 3, mae: 13.5135, rmse: 22.3192, mape: 0.0855
+step 4, mae: 13.8629, rmse: 22.9672, mape: 0.0880
+step 5, mae: 14.1707, rmse: 23.5504, mape: 0.0898
+step 6, mae: 14.4466, rmse: 24.0287, mape: 0.0916
+step 7, mae: 14.7047, rmse: 24.4553, mape: 0.0929
+step 8, mae: 14.9353, rmse: 24.8288, mape: 0.0946
+step 9, mae: 15.1485, rmse: 25.1609, mape: 0.0964
+step 10, mae: 15.3559, rmse: 25.4671, mape: 0.0984
+step 11, mae: 15.5661, rmse: 25.7456, mape: 0.1011
+step 12, mae: 15.8189, rmse: 26.0877, mape: 0.1027
+average, mae: 14.3872, rmse: 23.8727, mape: 0.0917
+Early stopping counter: 1 out of 10
+epoch 40, lr 0.000216, loss 13.6804, time 3.06 min
+step 1, mae: 12.0536, rmse: 19.5672, mape: 0.0764
+step 2, mae: 13.0367, rmse: 21.3728, mape: 0.0821
+step 3, mae: 13.5007, rmse: 22.2948, mape: 0.0852
+step 4, mae: 13.8666, rmse: 22.9731, mape: 0.0875
+step 5, mae: 14.1704, rmse: 23.5229, mape: 0.0895
+step 6, mae: 14.4469, rmse: 23.9963, mape: 0.0919
+step 7, mae: 14.7052, rmse: 24.4047, mape: 0.0937
+step 8, mae: 14.9250, rmse: 24.7832, mape: 0.0948
+step 9, mae: 15.1381, rmse: 25.1168, mape: 0.0964
+step 10, mae: 15.3379, rmse: 25.4203, mape: 0.0981
+step 11, mae: 15.5559, rmse: 25.7354, mape: 0.0995
+step 12, mae: 15.7801, rmse: 26.0319, mape: 0.1017
+average, mae: 14.3767, rmse: 23.8408, mape: 0.0914
+Early stopping counter: 2 out of 10
+epoch 41, lr 0.000216, loss 13.6632, time 3.06 min
+step 1, mae: 12.0632, rmse: 19.5786, mape: 0.0764
+step 2, mae: 13.0390, rmse: 21.3720, mape: 0.0822
+step 3, mae: 13.5084, rmse: 22.2904, mape: 0.0852
+step 4, mae: 13.8774, rmse: 22.9733, mape: 0.0877
+step 5, mae: 14.1718, rmse: 23.5147, mape: 0.0897
+step 6, mae: 14.4353, rmse: 23.9632, mape: 0.0918
+step 7, mae: 14.6920, rmse: 24.3843, mape: 0.0932
+step 8, mae: 14.9447, rmse: 24.7861, mape: 0.0949
+step 9, mae: 15.1482, rmse: 25.1062, mape: 0.0965
+step 10, mae: 15.3566, rmse: 25.4137, mape: 0.0981
+step 11, mae: 15.5691, rmse: 25.7250, mape: 0.0998
+step 12, mae: 15.7894, rmse: 26.0313, mape: 0.1015
+average, mae: 14.3832, rmse: 23.8337, mape: 0.0914
+Early stopping counter: 3 out of 10
+epoch 42, lr 0.000216, loss 13.6425, time 3.06 min
+step 1, mae: 12.0349, rmse: 19.5475, mape: 0.0769
+step 2, mae: 13.0208, rmse: 21.3428, mape: 0.0832
+step 3, mae: 13.4897, rmse: 22.2639, mape: 0.0860
+step 4, mae: 13.8515, rmse: 22.9447, mape: 0.0883
+step 5, mae: 14.1586, rmse: 23.4946, mape: 0.0907
+step 6, mae: 14.4178, rmse: 23.9441, mape: 0.0922
+step 7, mae: 14.6659, rmse: 24.3554, mape: 0.0939
+step 8, mae: 14.8929, rmse: 24.7231, mape: 0.0956
+step 9, mae: 15.1083, rmse: 25.0622, mape: 0.0974
+step 10, mae: 15.2963, rmse: 25.3458, mape: 0.0988
+step 11, mae: 15.5016, rmse: 25.6494, mape: 0.1005
+step 12, mae: 15.7562, rmse: 25.9820, mape: 0.1028
+average, mae: 14.3498, rmse: 23.7927, mape: 0.0922
+Early stopping counter: 4 out of 10
+epoch 43, lr 0.000216, loss 13.6226, time 3.06 min
+step 1, mae: 12.0371, rmse: 19.5403, mape: 0.0773
+step 2, mae: 13.0166, rmse: 21.3309, mape: 0.0830
+step 3, mae: 13.4810, rmse: 22.2479, mape: 0.0858
+step 4, mae: 13.8297, rmse: 22.9195, mape: 0.0877
+step 5, mae: 14.1277, rmse: 23.4725, mape: 0.0893
+step 6, mae: 14.4003, rmse: 23.9209, mape: 0.0919
+step 7, mae: 14.6485, rmse: 24.3259, mape: 0.0938
+step 8, mae: 14.8771, rmse: 24.6985, mape: 0.0954
+step 9, mae: 15.0872, rmse: 25.0389, mape: 0.0969
+step 10, mae: 15.2843, rmse: 25.3439, mape: 0.0982
+step 11, mae: 15.4863, rmse: 25.6514, mape: 0.0996
+step 12, mae: 15.7180, rmse: 25.9628, mape: 0.1013
+average, mae: 14.3331, rmse: 23.7758, mape: 0.0917
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 44, lr 0.000216, loss 13.6124, time 3.06 min
+step 1, mae: 12.0573, rmse: 19.5524, mape: 0.0764
+step 2, mae: 13.0368, rmse: 21.3557, mape: 0.0823
+step 3, mae: 13.5318, rmse: 22.3107, mape: 0.0851
+step 4, mae: 13.8968, rmse: 22.9994, mape: 0.0873
+step 5, mae: 14.1932, rmse: 23.5471, mape: 0.0894
+step 6, mae: 14.4614, rmse: 24.0173, mape: 0.0911
+step 7, mae: 14.7365, rmse: 24.4363, mape: 0.0928
+step 8, mae: 14.9744, rmse: 24.8361, mape: 0.0946
+step 9, mae: 15.1862, rmse: 25.1803, mape: 0.0962
+step 10, mae: 15.4028, rmse: 25.5029, mape: 0.0978
+step 11, mae: 15.6108, rmse: 25.8180, mape: 0.0993
+step 12, mae: 15.8381, rmse: 26.1214, mape: 0.1013
+average, mae: 14.4107, rmse: 23.8813, mape: 0.0911
+Early stopping counter: 1 out of 10
+epoch 45, lr 0.000216, loss 13.5964, time 3.06 min
+step 1, mae: 12.0430, rmse: 19.5383, mape: 0.0764
+step 2, mae: 13.0392, rmse: 21.3437, mape: 0.0823
+step 3, mae: 13.5315, rmse: 22.2721, mape: 0.0857
+step 4, mae: 13.8903, rmse: 22.9386, mape: 0.0880
+step 5, mae: 14.1788, rmse: 23.4820, mape: 0.0898
+step 6, mae: 14.4382, rmse: 23.9394, mape: 0.0915
+step 7, mae: 14.6902, rmse: 24.3460, mape: 0.0934
+step 8, mae: 14.9230, rmse: 24.7091, mape: 0.0955
+step 9, mae: 15.1354, rmse: 25.0287, mape: 0.0974
+step 10, mae: 15.3375, rmse: 25.3159, mape: 0.0993
+step 11, mae: 15.5365, rmse: 25.6171, mape: 0.1008
+step 12, mae: 15.7604, rmse: 25.9351, mape: 0.1021
+average, mae: 14.3756, rmse: 23.7760, mape: 0.0918
+Early stopping counter: 2 out of 10
+epoch 46, lr 0.000216, loss 13.5795, time 3.06 min
+step 1, mae: 12.0316, rmse: 19.5444, mape: 0.0760
+step 2, mae: 13.0097, rmse: 21.3526, mape: 0.0821
+step 3, mae: 13.4821, rmse: 22.2867, mape: 0.0852
+step 4, mae: 13.8366, rmse: 22.9551, mape: 0.0875
+step 5, mae: 14.1417, rmse: 23.5082, mape: 0.0898
+step 6, mae: 14.4111, rmse: 23.9848, mape: 0.0914
+step 7, mae: 14.6730, rmse: 24.4038, mape: 0.0937
+step 8, mae: 14.9013, rmse: 24.7652, mape: 0.0956
+step 9, mae: 15.1055, rmse: 25.1027, mape: 0.0968
+step 10, mae: 15.2969, rmse: 25.3910, mape: 0.0980
+step 11, mae: 15.4893, rmse: 25.6691, mape: 0.0998
+step 12, mae: 15.7247, rmse: 25.9753, mape: 0.1022
+average, mae: 14.3422, rmse: 23.8169, mape: 0.0915
+Early stopping counter: 3 out of 10
+epoch 47, lr 0.000216, loss 13.5689, time 3.06 min
+step 1, mae: 12.0484, rmse: 19.5440, mape: 0.0767
+step 2, mae: 13.0397, rmse: 21.3647, mape: 0.0822
+step 3, mae: 13.4882, rmse: 22.2950, mape: 0.0848
+step 4, mae: 13.8343, rmse: 22.9594, mape: 0.0869
+step 5, mae: 14.1329, rmse: 23.5077, mape: 0.0888
+step 6, mae: 14.4034, rmse: 23.9690, mape: 0.0905
+step 7, mae: 14.6407, rmse: 24.3655, mape: 0.0923
+step 8, mae: 14.8744, rmse: 24.7393, mape: 0.0938
+step 9, mae: 15.0832, rmse: 25.0761, mape: 0.0954
+step 10, mae: 15.2802, rmse: 25.3732, mape: 0.0970
+step 11, mae: 15.4778, rmse: 25.6581, mape: 0.0987
+step 12, mae: 15.6998, rmse: 25.9596, mape: 0.1004
+average, mae: 14.3338, rmse: 23.8055, mape: 0.0906
+Early stopping counter: 4 out of 10
+epoch 48, lr 0.000216, loss 13.5626, time 3.06 min
+step 1, mae: 12.0340, rmse: 19.5262, mape: 0.0774
+step 2, mae: 13.0224, rmse: 21.3490, mape: 0.0830
+step 3, mae: 13.4945, rmse: 22.2781, mape: 0.0862
+step 4, mae: 13.8521, rmse: 22.9544, mape: 0.0881
+step 5, mae: 14.1328, rmse: 23.4990, mape: 0.0896
+step 6, mae: 14.4005, rmse: 23.9556, mape: 0.0914
+step 7, mae: 14.6505, rmse: 24.3595, mape: 0.0932
+step 8, mae: 14.8859, rmse: 24.7315, mape: 0.0949
+step 9, mae: 15.0885, rmse: 25.0562, mape: 0.0967
+step 10, mae: 15.2687, rmse: 25.3410, mape: 0.0980
+step 11, mae: 15.4690, rmse: 25.6342, mape: 0.0998
+step 12, mae: 15.7015, rmse: 25.9464, mape: 0.1018
+average, mae: 14.3336, rmse: 23.7904, mape: 0.0917
+Early stopping counter: 5 out of 10
+epoch 49, lr 0.000216, loss 13.5397, time 3.06 min
+step 1, mae: 12.0478, rmse: 19.5224, mape: 0.0765
+step 2, mae: 13.0331, rmse: 21.3295, mape: 0.0820
+step 3, mae: 13.4990, rmse: 22.2576, mape: 0.0849
+step 4, mae: 13.8500, rmse: 22.9275, mape: 0.0876
+step 5, mae: 14.1385, rmse: 23.4879, mape: 0.0895
+step 6, mae: 14.4149, rmse: 23.9859, mape: 0.0911
+step 7, mae: 14.6689, rmse: 24.4055, mape: 0.0932
+step 8, mae: 14.8970, rmse: 24.7721, mape: 0.0951
+step 9, mae: 15.1065, rmse: 25.1051, mape: 0.0967
+step 10, mae: 15.3082, rmse: 25.4024, mape: 0.0987
+step 11, mae: 15.5096, rmse: 25.7041, mape: 0.1002
+step 12, mae: 15.7549, rmse: 26.0250, mape: 0.1027
+average, mae: 14.3526, rmse: 23.8172, mape: 0.0915
+Early stopping counter: 6 out of 10
+epoch 50, lr 0.000216, loss 13.5207, time 3.06 min
+step 1, mae: 12.0104, rmse: 19.5187, mape: 0.0761
+step 2, mae: 12.9947, rmse: 21.3403, mape: 0.0818
+step 3, mae: 13.4626, rmse: 22.2765, mape: 0.0847
+step 4, mae: 13.8360, rmse: 22.9609, mape: 0.0871
+step 5, mae: 14.1211, rmse: 23.5036, mape: 0.0889
+step 6, mae: 14.3950, rmse: 23.9780, mape: 0.0907
+step 7, mae: 14.6257, rmse: 24.3626, mape: 0.0923
+step 8, mae: 14.8447, rmse: 24.7199, mape: 0.0939
+step 9, mae: 15.0447, rmse: 25.0384, mape: 0.0954
+step 10, mae: 15.2362, rmse: 25.3250, mape: 0.0969
+step 11, mae: 15.4476, rmse: 25.6326, mape: 0.0985
+step 12, mae: 15.6754, rmse: 25.9501, mape: 0.1003
+average, mae: 14.3081, rmse: 23.7884, mape: 0.0906
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 51, lr 0.000130, loss 13.4821, time 3.06 min
+step 1, mae: 11.9952, rmse: 19.4950, mape: 0.0758
+step 2, mae: 12.9931, rmse: 21.3129, mape: 0.0821
+step 3, mae: 13.4669, rmse: 22.2560, mape: 0.0848
+step 4, mae: 13.8235, rmse: 22.9341, mape: 0.0871
+step 5, mae: 14.1228, rmse: 23.4714, mape: 0.0894
+step 6, mae: 14.3992, rmse: 23.9419, mape: 0.0912
+step 7, mae: 14.6392, rmse: 24.3596, mape: 0.0926
+step 8, mae: 14.8598, rmse: 24.7184, mape: 0.0945
+step 9, mae: 15.0654, rmse: 25.0401, mape: 0.0961
+step 10, mae: 15.2675, rmse: 25.3282, mape: 0.0986
+step 11, mae: 15.4607, rmse: 25.6323, mape: 0.0997
+step 12, mae: 15.6758, rmse: 25.9360, mape: 0.1010
+average, mae: 14.3144, rmse: 23.7740, mape: 0.0911
+Early stopping counter: 1 out of 10
+epoch 52, lr 0.000130, loss 13.4642, time 3.06 min
+step 1, mae: 11.9829, rmse: 19.4800, mape: 0.0759
+step 2, mae: 12.9733, rmse: 21.2956, mape: 0.0820
+step 3, mae: 13.4436, rmse: 22.2451, mape: 0.0848
+step 4, mae: 13.8031, rmse: 22.9232, mape: 0.0871
+step 5, mae: 14.0977, rmse: 23.4771, mape: 0.0891
+step 6, mae: 14.3617, rmse: 23.9411, mape: 0.0909
+step 7, mae: 14.6202, rmse: 24.3738, mape: 0.0927
+step 8, mae: 14.8394, rmse: 24.7384, mape: 0.0943
+step 9, mae: 15.0489, rmse: 25.0711, mape: 0.0961
+step 10, mae: 15.2352, rmse: 25.3551, mape: 0.0977
+step 11, mae: 15.4334, rmse: 25.6495, mape: 0.0995
+step 12, mae: 15.6492, rmse: 25.9368, mape: 0.1013
+average, mae: 14.2910, rmse: 23.7800, mape: 0.0910
+Early stopping counter: 2 out of 10
+epoch 53, lr 0.000130, loss 13.4505, time 3.06 min
+step 1, mae: 11.9862, rmse: 19.5092, mape: 0.0758
+step 2, mae: 12.9851, rmse: 21.3381, mape: 0.0818
+step 3, mae: 13.4650, rmse: 22.2919, mape: 0.0846
+step 4, mae: 13.8248, rmse: 22.9671, mape: 0.0868
+step 5, mae: 14.1251, rmse: 23.5193, mape: 0.0888
+step 6, mae: 14.3957, rmse: 23.9854, mape: 0.0905
+step 7, mae: 14.6468, rmse: 24.3990, mape: 0.0922
+step 8, mae: 14.8661, rmse: 24.7600, mape: 0.0938
+step 9, mae: 15.0804, rmse: 25.1020, mape: 0.0954
+step 10, mae: 15.2698, rmse: 25.3952, mape: 0.0968
+step 11, mae: 15.4624, rmse: 25.6822, mape: 0.0984
+step 12, mae: 15.6813, rmse: 25.9794, mape: 0.1002
+average, mae: 14.3160, rmse: 23.8167, mape: 0.0904
+Early stopping counter: 3 out of 10
+epoch 54, lr 0.000130, loss 13.4378, time 3.06 min
+step 1, mae: 11.9846, rmse: 19.4878, mape: 0.0764
+step 2, mae: 12.9785, rmse: 21.3133, mape: 0.0823
+step 3, mae: 13.4504, rmse: 22.2489, mape: 0.0852
+step 4, mae: 13.8132, rmse: 22.9251, mape: 0.0875
+step 5, mae: 14.1097, rmse: 23.4859, mape: 0.0892
+step 6, mae: 14.3746, rmse: 23.9570, mape: 0.0908
+step 7, mae: 14.6297, rmse: 24.3799, mape: 0.0926
+step 8, mae: 14.8565, rmse: 24.7498, mape: 0.0944
+step 9, mae: 15.0618, rmse: 25.0759, mape: 0.0960
+step 10, mae: 15.2525, rmse: 25.3572, mape: 0.0977
+step 11, mae: 15.4432, rmse: 25.6386, mape: 0.0993
+step 12, mae: 15.6680, rmse: 25.9492, mape: 0.1006
+average, mae: 14.3022, rmse: 23.7867, mape: 0.0910
+Early stopping counter: 4 out of 10
+epoch 55, lr 0.000130, loss 13.4340, time 3.06 min
+step 1, mae: 11.9932, rmse: 19.4815, mape: 0.0772
+step 2, mae: 12.9843, rmse: 21.3184, mape: 0.0827
+step 3, mae: 13.4607, rmse: 22.2666, mape: 0.0855
+step 4, mae: 13.8263, rmse: 22.9594, mape: 0.0876
+step 5, mae: 14.1259, rmse: 23.5333, mape: 0.0894
+step 6, mae: 14.3933, rmse: 24.0038, mape: 0.0908
+step 7, mae: 14.6473, rmse: 24.4135, mape: 0.0926
+step 8, mae: 14.8660, rmse: 24.7846, mape: 0.0944
+step 9, mae: 15.0769, rmse: 25.1200, mape: 0.0957
+step 10, mae: 15.2600, rmse: 25.4006, mape: 0.0975
+step 11, mae: 15.4562, rmse: 25.7145, mape: 0.0988
+step 12, mae: 15.6904, rmse: 26.0333, mape: 0.1009
+average, mae: 14.3153, rmse: 23.8266, mape: 0.0911
+Early stopping counter: 5 out of 10
+epoch 56, lr 0.000130, loss 13.4211, time 3.06 min
+step 1, mae: 11.9771, rmse: 19.4756, mape: 0.0757
+step 2, mae: 12.9765, rmse: 21.3141, mape: 0.0816
+step 3, mae: 13.4572, rmse: 22.2553, mape: 0.0846
+step 4, mae: 13.8129, rmse: 22.9350, mape: 0.0869
+step 5, mae: 14.1104, rmse: 23.4920, mape: 0.0887
+step 6, mae: 14.3862, rmse: 23.9604, mape: 0.0907
+step 7, mae: 14.6261, rmse: 24.3660, mape: 0.0921
+step 8, mae: 14.8498, rmse: 24.7445, mape: 0.0939
+step 9, mae: 15.0505, rmse: 25.0647, mape: 0.0953
+step 10, mae: 15.2371, rmse: 25.3510, mape: 0.0970
+step 11, mae: 15.4327, rmse: 25.6447, mape: 0.0986
+step 12, mae: 15.6481, rmse: 25.9376, mape: 0.1003
+average, mae: 14.2973, rmse: 23.7843, mape: 0.0905
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 57, lr 0.000130, loss 13.4128, time 3.06 min
+step 1, mae: 11.9785, rmse: 19.4690, mape: 0.0768
+step 2, mae: 12.9787, rmse: 21.3009, mape: 0.0829
+step 3, mae: 13.4440, rmse: 22.2395, mape: 0.0855
+step 4, mae: 13.8015, rmse: 22.9176, mape: 0.0878
+step 5, mae: 14.1006, rmse: 23.4751, mape: 0.0896
+step 6, mae: 14.3731, rmse: 23.9424, mape: 0.0915
+step 7, mae: 14.6181, rmse: 24.3416, mape: 0.0934
+step 8, mae: 14.8486, rmse: 24.7076, mape: 0.0953
+step 9, mae: 15.0468, rmse: 25.0355, mape: 0.0964
+step 10, mae: 15.2376, rmse: 25.3293, mape: 0.0980
+step 11, mae: 15.4268, rmse: 25.6055, mape: 0.0997
+step 12, mae: 15.6488, rmse: 25.9144, mape: 0.1013
+average, mae: 14.2922, rmse: 23.7619, mape: 0.0915
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 58, lr 0.000130, loss 13.4062, time 3.07 min
+step 1, mae: 11.9934, rmse: 19.4964, mape: 0.0761
+step 2, mae: 12.9997, rmse: 21.3351, mape: 0.0822
+step 3, mae: 13.4730, rmse: 22.2863, mape: 0.0853
+step 4, mae: 13.8208, rmse: 22.9639, mape: 0.0871
+step 5, mae: 14.1198, rmse: 23.5250, mape: 0.0890
+step 6, mae: 14.3972, rmse: 24.0000, mape: 0.0908
+step 7, mae: 14.6675, rmse: 24.4364, mape: 0.0928
+step 8, mae: 14.8884, rmse: 24.7991, mape: 0.0944
+step 9, mae: 15.1051, rmse: 25.1316, mape: 0.0962
+step 10, mae: 15.2750, rmse: 25.4016, mape: 0.0973
+step 11, mae: 15.4767, rmse: 25.7029, mape: 0.0990
+step 12, mae: 15.7069, rmse: 26.0041, mape: 0.1011
+average, mae: 14.3272, rmse: 23.8305, mape: 0.0909
+Early stopping counter: 1 out of 10
+epoch 59, lr 0.000130, loss 13.3942, time 3.07 min
+step 1, mae: 11.9792, rmse: 19.4951, mape: 0.0754
+step 2, mae: 12.9808, rmse: 21.3425, mape: 0.0815
+step 3, mae: 13.4599, rmse: 22.3066, mape: 0.0844
+step 4, mae: 13.8229, rmse: 22.9968, mape: 0.0866
+step 5, mae: 14.1252, rmse: 23.5598, mape: 0.0886
+step 6, mae: 14.3935, rmse: 24.0264, mape: 0.0905
+step 7, mae: 14.6497, rmse: 24.4448, mape: 0.0921
+step 8, mae: 14.8674, rmse: 24.8022, mape: 0.0937
+step 9, mae: 15.0672, rmse: 25.1192, mape: 0.0954
+step 10, mae: 15.2570, rmse: 25.4073, mape: 0.0968
+step 11, mae: 15.4578, rmse: 25.7042, mape: 0.0984
+step 12, mae: 15.6685, rmse: 25.9912, mape: 0.1002
+average, mae: 14.3110, rmse: 23.8396, mape: 0.0903
+Early stopping counter: 2 out of 10
+epoch 60, lr 0.000130, loss 13.3895, time 3.07 min
+step 1, mae: 11.9656, rmse: 19.4838, mape: 0.0757
+step 2, mae: 12.9700, rmse: 21.3259, mape: 0.0816
+step 3, mae: 13.4446, rmse: 22.2772, mape: 0.0845
+step 4, mae: 13.8099, rmse: 22.9686, mape: 0.0867
+step 5, mae: 14.1221, rmse: 23.5421, mape: 0.0887
+step 6, mae: 14.3859, rmse: 24.0046, mape: 0.0903
+step 7, mae: 14.6447, rmse: 24.4218, mape: 0.0921
+step 8, mae: 14.8700, rmse: 24.7786, mape: 0.0937
+step 9, mae: 15.0860, rmse: 25.1098, mape: 0.0953
+step 10, mae: 15.2768, rmse: 25.3880, mape: 0.0968
+step 11, mae: 15.4716, rmse: 25.6765, mape: 0.0983
+step 12, mae: 15.6817, rmse: 25.9786, mape: 0.0999
+average, mae: 14.3110, rmse: 23.8195, mape: 0.0903
+Early stopping counter: 3 out of 10
+epoch 61, lr 0.000130, loss 13.3802, time 3.07 min
+step 1, mae: 11.9916, rmse: 19.4932, mape: 0.0758
+step 2, mae: 12.9834, rmse: 21.3326, mape: 0.0815
+step 3, mae: 13.4649, rmse: 22.2933, mape: 0.0844
+step 4, mae: 13.8353, rmse: 22.9938, mape: 0.0866
+step 5, mae: 14.1375, rmse: 23.5619, mape: 0.0886
+step 6, mae: 14.4167, rmse: 24.0509, mape: 0.0903
+step 7, mae: 14.6706, rmse: 24.4718, mape: 0.0922
+step 8, mae: 14.8983, rmse: 24.8449, mape: 0.0938
+step 9, mae: 15.0900, rmse: 25.1559, mape: 0.0954
+step 10, mae: 15.2800, rmse: 25.4513, mape: 0.0971
+step 11, mae: 15.4734, rmse: 25.7432, mape: 0.0987
+step 12, mae: 15.7010, rmse: 26.0546, mape: 0.1004
+average, mae: 14.3288, rmse: 23.8620, mape: 0.0904
+Early stopping counter: 4 out of 10
+epoch 62, lr 0.000130, loss 13.3695, time 3.07 min
+step 1, mae: 11.9622, rmse: 19.4809, mape: 0.0758
+step 2, mae: 12.9598, rmse: 21.3151, mape: 0.0817
+step 3, mae: 13.4337, rmse: 22.2650, mape: 0.0846
+step 4, mae: 13.7921, rmse: 22.9477, mape: 0.0869
+step 5, mae: 14.1007, rmse: 23.5126, mape: 0.0889
+step 6, mae: 14.3659, rmse: 23.9723, mape: 0.0907
+step 7, mae: 14.6184, rmse: 24.3895, mape: 0.0925
+step 8, mae: 14.8397, rmse: 24.7506, mape: 0.0940
+step 9, mae: 15.0391, rmse: 25.0641, mape: 0.0956
+step 10, mae: 15.2253, rmse: 25.3388, mape: 0.0971
+step 11, mae: 15.4219, rmse: 25.6270, mape: 0.0988
+step 12, mae: 15.6381, rmse: 25.9174, mape: 0.1005
+average, mae: 14.2834, rmse: 23.7872, mape: 0.0906
+Early stopping counter: 5 out of 10
+epoch 63, lr 0.000130, loss 13.3623, time 3.07 min
+step 1, mae: 11.9981, rmse: 19.4828, mape: 0.0765
+step 2, mae: 12.9770, rmse: 21.3018, mape: 0.0822
+step 3, mae: 13.4555, rmse: 22.2535, mape: 0.0852
+step 4, mae: 13.8246, rmse: 22.9513, mape: 0.0876
+step 5, mae: 14.1243, rmse: 23.5123, mape: 0.0896
+step 6, mae: 14.4027, rmse: 23.9934, mape: 0.0912
+step 7, mae: 14.6635, rmse: 24.4203, mape: 0.0930
+step 8, mae: 14.8765, rmse: 24.7779, mape: 0.0946
+step 9, mae: 15.0750, rmse: 25.0979, mape: 0.0962
+step 10, mae: 15.2715, rmse: 25.4047, mape: 0.0974
+step 11, mae: 15.4515, rmse: 25.6742, mape: 0.0992
+step 12, mae: 15.6820, rmse: 25.9940, mape: 0.1010
+average, mae: 14.3171, rmse: 23.8125, mape: 0.0912
+Early stopping counter: 6 out of 10
+epoch 64, lr 0.000130, loss 13.3575, time 3.08 min
+step 1, mae: 11.9553, rmse: 19.4552, mape: 0.0761
+step 2, mae: 12.9525, rmse: 21.2922, mape: 0.0819
+step 3, mae: 13.4298, rmse: 22.2436, mape: 0.0847
+step 4, mae: 13.7897, rmse: 22.9370, mape: 0.0869
+step 5, mae: 14.0902, rmse: 23.4934, mape: 0.0888
+step 6, mae: 14.3617, rmse: 23.9713, mape: 0.0906
+step 7, mae: 14.6098, rmse: 24.3793, mape: 0.0924
+step 8, mae: 14.8378, rmse: 24.7587, mape: 0.0939
+step 9, mae: 15.0386, rmse: 25.0763, mape: 0.0956
+step 10, mae: 15.2360, rmse: 25.3757, mape: 0.0974
+step 11, mae: 15.4298, rmse: 25.6689, mape: 0.0987
+step 12, mae: 15.6457, rmse: 25.9511, mape: 0.1009
+average, mae: 14.2817, rmse: 23.7905, mape: 0.0907
+Early stopping counter: 7 out of 10
+epoch 65, lr 0.000130, loss 13.3470, time 3.07 min
+step 1, mae: 11.9563, rmse: 19.4701, mape: 0.0755
+step 2, mae: 12.9621, rmse: 21.3171, mape: 0.0815
+step 3, mae: 13.4328, rmse: 22.2677, mape: 0.0843
+step 4, mae: 13.8128, rmse: 22.9757, mape: 0.0867
+step 5, mae: 14.1124, rmse: 23.5307, mape: 0.0886
+step 6, mae: 14.4013, rmse: 24.0289, mape: 0.0905
+step 7, mae: 14.6450, rmse: 24.4426, mape: 0.0921
+step 8, mae: 14.8756, rmse: 24.8190, mape: 0.0938
+step 9, mae: 15.0719, rmse: 25.1341, mape: 0.0953
+step 10, mae: 15.2680, rmse: 25.4334, mape: 0.0968
+step 11, mae: 15.4746, rmse: 25.7369, mape: 0.0985
+step 12, mae: 15.6846, rmse: 26.0343, mape: 0.1002
+average, mae: 14.3084, rmse: 23.8408, mape: 0.0903
+Early stopping counter: 8 out of 10
+epoch 66, lr 0.000130, loss 13.3397, time 3.06 min
+step 1, mae: 11.9607, rmse: 19.4679, mape: 0.0755
+step 2, mae: 12.9583, rmse: 21.3020, mape: 0.0815
+step 3, mae: 13.4280, rmse: 22.2436, mape: 0.0845
+step 4, mae: 13.7835, rmse: 22.9289, mape: 0.0869
+step 5, mae: 14.0818, rmse: 23.4906, mape: 0.0887
+step 6, mae: 14.3495, rmse: 23.9570, mape: 0.0906
+step 7, mae: 14.5983, rmse: 24.3713, mape: 0.0923
+step 8, mae: 14.8208, rmse: 24.7369, mape: 0.0938
+step 9, mae: 15.0246, rmse: 25.0565, mape: 0.0954
+step 10, mae: 15.2122, rmse: 25.3359, mape: 0.0969
+step 11, mae: 15.3999, rmse: 25.6162, mape: 0.0984
+step 12, mae: 15.6200, rmse: 25.9090, mape: 0.1004
+average, mae: 14.2700, rmse: 23.7736, mape: 0.0904
+At least 2 validation metrics improved, saving model to cpt/d08_model
+epoch 67, lr 0.000130, loss 13.3369, time 3.07 min
+step 1, mae: 11.9587, rmse: 19.4667, mape: 0.0755
+step 2, mae: 12.9667, rmse: 21.3309, mape: 0.0814
+step 3, mae: 13.4473, rmse: 22.3045, mape: 0.0845
+step 4, mae: 13.8138, rmse: 23.0016, mape: 0.0866
+step 5, mae: 14.1191, rmse: 23.5666, mape: 0.0885
+step 6, mae: 14.3862, rmse: 24.0328, mape: 0.0905
+step 7, mae: 14.6341, rmse: 24.4400, mape: 0.0924
+step 8, mae: 14.8528, rmse: 24.7952, mape: 0.0939
+step 9, mae: 15.0618, rmse: 25.1236, mape: 0.0956
+step 10, mae: 15.2543, rmse: 25.4152, mape: 0.0973
+step 11, mae: 15.4410, rmse: 25.6929, mape: 0.0989
+step 12, mae: 15.6559, rmse: 25.9902, mape: 0.1004
+average, mae: 14.2996, rmse: 23.8371, mape: 0.0905
+Early stopping counter: 1 out of 10
+epoch 68, lr 0.000130, loss 13.3298, time 3.07 min
+step 1, mae: 11.9427, rmse: 19.4474, mape: 0.0758
+step 2, mae: 12.9501, rmse: 21.2943, mape: 0.0820
+step 3, mae: 13.4253, rmse: 22.2520, mape: 0.0848
+step 4, mae: 13.7873, rmse: 22.9423, mape: 0.0871
+step 5, mae: 14.0879, rmse: 23.5105, mape: 0.0887
+step 6, mae: 14.3545, rmse: 23.9763, mape: 0.0903
+step 7, mae: 14.6001, rmse: 24.3815, mape: 0.0921
+step 8, mae: 14.8182, rmse: 24.7318, mape: 0.0940
+step 9, mae: 15.0222, rmse: 25.0493, mape: 0.0957
+step 10, mae: 15.2115, rmse: 25.3479, mape: 0.0971
+step 11, mae: 15.3952, rmse: 25.6210, mape: 0.0987
+step 12, mae: 15.6177, rmse: 25.9266, mape: 0.1005
+average, mae: 14.2679, rmse: 23.7795, mape: 0.0906
+Early stopping counter: 2 out of 10
+epoch 69, lr 0.000130, loss 13.3195, time 3.06 min
+step 1, mae: 11.9510, rmse: 19.4531, mape: 0.0763
+step 2, mae: 12.9618, rmse: 21.2950, mape: 0.0827
+step 3, mae: 13.4320, rmse: 22.2479, mape: 0.0853
+step 4, mae: 13.7959, rmse: 22.9344, mape: 0.0876
+step 5, mae: 14.0913, rmse: 23.4909, mape: 0.0892
+step 6, mae: 14.3589, rmse: 23.9566, mape: 0.0907
+step 7, mae: 14.6082, rmse: 24.3629, mape: 0.0928
+step 8, mae: 14.8280, rmse: 24.7331, mape: 0.0941
+step 9, mae: 15.0324, rmse: 25.0617, mape: 0.0957
+step 10, mae: 15.2271, rmse: 25.3520, mape: 0.0973
+step 11, mae: 15.4162, rmse: 25.6277, mape: 0.0988
+step 12, mae: 15.6361, rmse: 25.9312, mape: 0.1007
+average, mae: 14.2785, rmse: 23.7768, mape: 0.0909
+Early stopping counter: 3 out of 10
+epoch 70, lr 0.000130, loss 13.3128, time 3.06 min
+step 1, mae: 11.9750, rmse: 19.4763, mape: 0.0758
+step 2, mae: 12.9668, rmse: 21.3212, mape: 0.0816
+step 3, mae: 13.4495, rmse: 22.2789, mape: 0.0849
+step 4, mae: 13.8228, rmse: 22.9753, mape: 0.0871
+step 5, mae: 14.1289, rmse: 23.5415, mape: 0.0888
+step 6, mae: 14.4050, rmse: 24.0132, mape: 0.0905
+step 7, mae: 14.6409, rmse: 24.4121, mape: 0.0922
+step 8, mae: 14.8592, rmse: 24.7859, mape: 0.0936
+step 9, mae: 15.0597, rmse: 25.1046, mape: 0.0953
+step 10, mae: 15.2461, rmse: 25.3943, mape: 0.0965
+step 11, mae: 15.4329, rmse: 25.6710, mape: 0.0980
+step 12, mae: 15.6445, rmse: 25.9682, mape: 0.0998
+average, mae: 14.3028, rmse: 23.8185, mape: 0.0903
+Early stopping counter: 4 out of 10
+epoch 71, lr 0.000130, loss 13.3075, time 3.06 min
+step 1, mae: 11.9513, rmse: 19.4537, mape: 0.0762
+step 2, mae: 12.9591, rmse: 21.3042, mape: 0.0823
+step 3, mae: 13.4316, rmse: 22.2736, mape: 0.0848
+step 4, mae: 13.7966, rmse: 22.9667, mape: 0.0870
+step 5, mae: 14.1039, rmse: 23.5360, mape: 0.0886
+step 6, mae: 14.3779, rmse: 24.0150, mape: 0.0904
+step 7, mae: 14.6310, rmse: 24.4342, mape: 0.0922
+step 8, mae: 14.8618, rmse: 24.8080, mape: 0.0940
+step 9, mae: 15.0686, rmse: 25.1310, mape: 0.0959
+step 10, mae: 15.2585, rmse: 25.4186, mape: 0.0976
+step 11, mae: 15.4499, rmse: 25.7004, mape: 0.0992
+step 12, mae: 15.6748, rmse: 26.0093, mape: 0.1012
+average, mae: 14.2973, rmse: 23.8289, mape: 0.0908
+Early stopping counter: 5 out of 10
+epoch 72, lr 0.000130, loss 13.2976, time 3.06 min
+step 1, mae: 11.9541, rmse: 19.4661, mape: 0.0753
+step 2, mae: 12.9592, rmse: 21.3233, mape: 0.0814
+step 3, mae: 13.4400, rmse: 22.2863, mape: 0.0843
+step 4, mae: 13.7987, rmse: 22.9719, mape: 0.0865
+step 5, mae: 14.1055, rmse: 23.5416, mape: 0.0883
+step 6, mae: 14.3882, rmse: 24.0251, mape: 0.0901
+step 7, mae: 14.6302, rmse: 24.4302, mape: 0.0918
+step 8, mae: 14.8493, rmse: 24.7941, mape: 0.0934
+step 9, mae: 15.0572, rmse: 25.1128, mape: 0.0950
+step 10, mae: 15.2490, rmse: 25.4096, mape: 0.0965
+step 11, mae: 15.4332, rmse: 25.6882, mape: 0.0981
+step 12, mae: 15.6496, rmse: 25.9905, mape: 0.1000
+average, mae: 14.2931, rmse: 23.8272, mape: 0.0901
+Early stopping counter: 6 out of 10
+epoch 73, lr 0.000130, loss 13.2939, time 3.06 min
+step 1, mae: 11.9426, rmse: 19.4494, mape: 0.0758
+step 2, mae: 12.9481, rmse: 21.2877, mape: 0.0818
+step 3, mae: 13.4253, rmse: 22.2398, mape: 0.0848
+step 4, mae: 13.7889, rmse: 22.9351, mape: 0.0871
+step 5, mae: 14.1010, rmse: 23.5110, mape: 0.0892
+step 6, mae: 14.3772, rmse: 23.9903, mape: 0.0910
+step 7, mae: 14.6294, rmse: 24.3992, mape: 0.0927
+step 8, mae: 14.8506, rmse: 24.7670, mape: 0.0943
+step 9, mae: 15.0607, rmse: 25.1132, mape: 0.0958
+step 10, mae: 15.2581, rmse: 25.4154, mape: 0.0974
+step 11, mae: 15.4475, rmse: 25.6935, mape: 0.0990
+step 12, mae: 15.6623, rmse: 25.9860, mape: 0.1010
+average, mae: 14.2913, rmse: 23.8070, mape: 0.0908
+Early stopping counter: 7 out of 10
+epoch 74, lr 0.000130, loss 13.2890, time 3.06 min
+step 1, mae: 11.9443, rmse: 19.4492, mape: 0.0757
+step 2, mae: 12.9419, rmse: 21.2910, mape: 0.0816
+step 3, mae: 13.4140, rmse: 22.2437, mape: 0.0844
+step 4, mae: 13.7843, rmse: 22.9385, mape: 0.0867
+step 5, mae: 14.1003, rmse: 23.4992, mape: 0.0886
+step 6, mae: 14.3802, rmse: 23.9600, mape: 0.0909
+step 7, mae: 14.6175, rmse: 24.3691, mape: 0.0925
+step 8, mae: 14.8351, rmse: 24.7398, mape: 0.0940
+step 9, mae: 15.0332, rmse: 25.0547, mape: 0.0957
+step 10, mae: 15.2174, rmse: 25.3493, mape: 0.0970
+step 11, mae: 15.4148, rmse: 25.6333, mape: 0.0985
+step 12, mae: 15.6308, rmse: 25.9294, mape: 0.1001
+average, mae: 14.2764, rmse: 23.7777, mape: 0.0905
+Early stopping counter: 8 out of 10
+epoch 75, lr 0.000130, loss 13.2823, time 3.06 min
+step 1, mae: 11.9457, rmse: 19.4412, mape: 0.0757
+step 2, mae: 12.9567, rmse: 21.2875, mape: 0.0823
+step 3, mae: 13.4379, rmse: 22.2431, mape: 0.0849
+step 4, mae: 13.8000, rmse: 22.9471, mape: 0.0870
+step 5, mae: 14.1068, rmse: 23.5090, mape: 0.0893
+step 6, mae: 14.3798, rmse: 24.0078, mape: 0.0909
+step 7, mae: 14.6340, rmse: 24.4306, mape: 0.0928
+step 8, mae: 14.8621, rmse: 24.8005, mape: 0.0945
+step 9, mae: 15.0732, rmse: 25.1401, mape: 0.0961
+step 10, mae: 15.2692, rmse: 25.4413, mape: 0.0979
+step 11, mae: 15.4627, rmse: 25.7296, mape: 0.0995
+step 12, mae: 15.6982, rmse: 26.0152, mape: 0.1024
+average, mae: 14.3025, rmse: 23.8251, mape: 0.0911
+Early stopping counter: 9 out of 10
+epoch 76, lr 0.000130, loss 13.2731, time 3.05 min
+step 1, mae: 11.9467, rmse: 19.4409, mape: 0.0762
+step 2, mae: 12.9545, rmse: 21.2866, mape: 0.0823
+step 3, mae: 13.4284, rmse: 22.2376, mape: 0.0851
+step 4, mae: 13.7890, rmse: 22.9418, mape: 0.0871
+step 5, mae: 14.0947, rmse: 23.5041, mape: 0.0891
+step 6, mae: 14.3691, rmse: 23.9822, mape: 0.0906
+step 7, mae: 14.6117, rmse: 24.3876, mape: 0.0924
+step 8, mae: 14.8313, rmse: 24.7573, mape: 0.0939
+step 9, mae: 15.0391, rmse: 25.0928, mape: 0.0952
+step 10, mae: 15.2250, rmse: 25.3757, mape: 0.0969
+step 11, mae: 15.4177, rmse: 25.6637, mape: 0.0985
+step 12, mae: 15.6282, rmse: 25.9530, mape: 0.1002
+average, mae: 14.2783, rmse: 23.7926, mape: 0.0906
+Early stopping counter: 10 out of 10
+Early stopping triggered
+Best epoch is: 66
+Total training time: 4h 30m 39s
+Training stopped early at epoch 76 due to no improvement in validation score
+======================TEST MODE======================
+step 1, mae: 11.9410, rmse: 19.5216, mape: 0.0767
+step 2, mae: 12.9753, rmse: 21.4567, mape: 0.0831
+step 3, mae: 13.4843, rmse: 22.4833, mape: 0.0864
+step 4, mae: 13.8804, rmse: 23.2541, mape: 0.0891
+step 5, mae: 14.2163, rmse: 23.8940, mape: 0.0912
+step 6, mae: 14.5228, rmse: 24.4444, mape: 0.0934
+step 7, mae: 14.8091, rmse: 24.9395, mape: 0.0954
+step 8, mae: 15.0581, rmse: 25.3611, mape: 0.0971
+step 9, mae: 15.2950, rmse: 25.7417, mape: 0.0989
+step 10, mae: 15.5185, rmse: 26.0865, mape: 0.1006
+step 11, mae: 15.7398, rmse: 26.4270, mape: 0.1024
+step 12, mae: 16.0005, rmse: 26.7859, mape: 0.1046
+average, mae: 14.4536, rmse: 24.2907, mape: 0.0932
